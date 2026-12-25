@@ -1,0 +1,8 @@
+{
+  "name": "Remix DipeshWorks",
+  "description": "Modern, responsive web design and development portfolio for DipeshWorks (dipeshworks.in). Building fast, clean websites that help small businesses and startups grow.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
